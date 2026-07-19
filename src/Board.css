@@ -1,7 +1,7 @@
 body{
     /* background: linear-gradient(#ff4d4d,
      #ffffff); */
-    background-image: url("src/assets/pokemon_gif_background.gif");
+    background-image: url("./assets/pokemon_gif_background.gif");
     background-size: cover;
     background-position: center;
     margin:0;
