@@ -52,6 +52,12 @@ export function Board() {
         if (nextScore > highscore){
             setHighScore(nextScore);
         }
+        
+        // Win screen
+
+        if (nextScore == pokemon_list.length){
+            console.log("you win")
+        }
         setClickedCards(
             prevClicked => [...prevClicked, id]
         );

@@ -1,10 +1,11 @@
 body{
-    background: linear-gradient(#ff4d4d, #ffffff);
-    background-size: 100% 400%;
-  
-  /* 3. Run the vertical animation smoothly and infinitely */
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+    /* background: linear-gradient(#ff4d4d,
+     #ffffff); */
+    background-image: url("src/assets/pokemon_gif_background.gif");
+    background-size: cover;
+    background-position: center;
+    margin:0;
+
 }
 
 
@@ -13,7 +14,7 @@ body{
 .grid-container{
     display:grid;
     grid-template-columns: repeat(5, 1fr);
-    
+    border-color: aqua;
     max-width: 1600px;
     margin: 40px auto;
     
@@ -21,13 +22,14 @@ body{
 
     gap: 20px;
     padding: 20px;
+    border:0;
+    outline:0;
     
 }
 
 .grid-item{
-    background-color: green;
-    /* height: 35vh;
-    aspect-ratio: 1 / 1.5;  */
+    background-color: transparent;
+    border: 10px solid black;
     border-radius: 12px;
     padding: 12px;
     display: flex;
